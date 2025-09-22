@@ -114,7 +114,7 @@ info.BorderColor3 = Color3.fromRGB(27, 42, 53)
 info.Position = UDim2.new(-0.0270676669, 0, 0.856941879, 0)
 info.Size = UDim2.new(0, 200, 0, 50)
 info.Font = Enum.Font.ArialBold
-info.Text = "By CreXxX56/HeckerX"
+info.Text = "By Mekfung1mill"
 info.TextColor3 = Color3.fromRGB(255, 255, 255)
 info.TextSize = 14.000
 
